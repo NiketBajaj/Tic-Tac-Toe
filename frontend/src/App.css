@@ -1,0 +1,87 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app h1 {
+  color: white;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.difficulty-selector {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.difficulty-selector label {
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.difficulty-button {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  background-color: #34495e;
+  color: white;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.difficulty-button:hover {
+  background-color: #3e5871;
+  transform: translateY(-2px);
+}
+
+.difficulty-button.active {
+  background-color: #27ae60;
+  border-color: #2ecc71;
+  transform: scale(1.05);
+}
+
+.reset-button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.reset-button:hover {
+  background-color: #2ecc71;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+}
+
+.reset-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 500px) {
+  .app h1 {
+    font-size: 2rem;
+  }
+
+  .difficulty-selector {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

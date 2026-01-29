@@ -1,0 +1,43 @@
+.scoreboard {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 15px 25px;
+  border-radius: 12px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.score-item {
+  color: #ecf0f1;
+  font-weight: 500;
+}
+
+.score-value {
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-left: 5px;
+}
+
+.x-score {
+  color: #e74c3c;
+}
+
+.o-score {
+  color: #3498db;
+}
+
+@media (max-width: 500px) {
+  .scoreboard {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 1rem;
+  }
+
+  .score-value {
+    font-size: 1.1rem;
+  }
+}

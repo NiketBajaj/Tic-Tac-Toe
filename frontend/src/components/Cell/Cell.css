@@ -1,0 +1,41 @@
+.cell {
+  background-color: #34495e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  border-radius: 8px;
+  transition: background 0.3s, transform 0.1s;
+  font-weight: bold;
+  user-select: none;
+}
+
+.cell:hover:not(.taken) {
+  background-color: #3e5871;
+  transform: scale(1.05);
+}
+
+.cell.taken {
+  cursor: not-allowed;
+}
+
+.cell.x {
+  color: #e74c3c;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.cell.o {
+  color: #3498db;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
